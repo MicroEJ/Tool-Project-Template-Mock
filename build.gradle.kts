@@ -1,5 +1,5 @@
 plugins {
-    id("com.microej.gradle.mock") version "1.9.0"
+    id("com.microej.gradle.mock") version "2.0.0"
 }
 
 group = "com.mycompany"
